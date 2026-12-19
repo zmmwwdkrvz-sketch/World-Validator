@@ -1,0 +1,30 @@
+{
+  "FileVersion": 3,
+  "Version": 2,
+  "VersionName": "1.0.1",
+  "FriendlyName": "World Validator",
+  "Description": "Editor plugin for non-destructive level and environment diagnostics in Unreal Engine.",
+  "Category": "Editor",
+  "CreatedBy": "Ryan Alucard",
+  "CreatedByURL": "",
+  "DocsURL": "",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "WorldValidator",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "DataValidation",
+      "Enabled": true
+    }
+  ]
+}
