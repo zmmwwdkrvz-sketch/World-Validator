@@ -1,1 +1,8 @@
-
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.user
+*.suo
+*.sdf
+.vs/
